@@ -1,0 +1,4 @@
+Dataset: SDADDS-Guelma_Printed.rar
+SHA-256: 127d29a74e67fe50ac99df038e19ee25930a627b7f8bdf523cbb9bd69caccaf8
+Verification: PASSED
+Original and backup checksums match: True
